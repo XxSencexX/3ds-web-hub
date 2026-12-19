@@ -10,7 +10,7 @@ This project does **not** port Roblox or YouTube to the 3DS. The 3DS cannot run 
 
 - Native 3DS homebrew UI using `libctru`
 - YouTube and Roblox shortcut screens
-- D-pad navigation and touch-friendly on-screen instructions
+- D-pad navigation and on-screen instructions
 - No bundled copyrighted content, credentials, or network proxy
 - MIT license
 
